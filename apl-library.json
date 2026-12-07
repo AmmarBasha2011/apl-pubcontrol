@@ -1,0 +1,20 @@
+{
+  "name": "pubcontrol",
+  "package": "pubcontrol",
+  "version": "1.0.0",
+  "title": "مكتبة pubcontrol — مكتبة pubcontrol للغة APL للغة APL",
+  "description": "مكتبة pubcontrol للغة APL. كلمات عربية للغة APL تلف حزمة pubcontrol.",
+  "entry": "pubcontrol_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pubcontrol"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pubcontrol"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pubcontrol"
+}
