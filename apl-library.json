@@ -3,7 +3,7 @@
  "package": "pubcontrol",
  "version": "1.0.0",
  "title": "مكتبة pubcontrol للغة APL",
- "description": "مكتبة pubcontrol للغة APL. كلمات عربية للغة APL تلف حزمة pubcontrol.",
+ "description": "نشر التحديثات الفورية بأسماء عربية: العناصر والصيغ والردود.",
  "entry": "pubcontrol_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
