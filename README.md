@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pubcontrol للغة APL
 
 مكتبة pubcontrol للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pubcontrol`.
